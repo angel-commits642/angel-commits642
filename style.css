@@ -1,0 +1,190 @@
+/* ================================
+   RESET BÁSICO
+   ================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================================
+   ESTILOS GENERALES DEL BODY
+   ================================ */
+body {
+  /* Fondo con imagen fija desde Unsplash */
+  background: url("https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb") no-repeat center center fixed;
+  background-size: cover; /* Para que la imagen se ajuste a toda la pantalla */
+  color: #dcdcdc; /* Texto gris claro */
+  line-height: 1.6; /* Espaciado de líneas para mejor lectura */
+}
+
+/* ================================
+   HEADER (barra superior de navegación)
+   ================================ */
+header {
+  background: rgba(10, 25, 50, 0.95); /* Fondo azul oscuro casi sólido */
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between; /* Logo a la izquierda, nav a la derecha */
+  align-items: center;
+  border-bottom: 2px solid #3a3a7a;
+  box-shadow: 0 0 20px rgba(150, 0, 255, 0.3);
+}
+
+/* Logo */
+header .logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffffff; /* Texto claro */
+  background: linear-gradient(135deg, #9f5fff, #4dd0e1); /* Fondo degradado */
+  padding: 8px 16px;
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(163, 106, 255, 0.5);
+}
+
+/* Menú de navegación */
+header nav {
+  display: flex;
+  gap: 20px; /* Separación entre enlaces */
+}
+
+header nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1); /* Fondo translúcido */
+  transition: all 0.3s ease;
+}
+
+/* Efecto hover */
+header nav a:hover {
+  background: linear-gradient(90deg, #9f5fff, #4dd0e1); /* Fondo degradado */
+  color: #0d1e33; /* Contraste con el fondo oscuro */
+  box-shadow: 0 0 15px rgba(163, 106, 255, 0.6);
+  transform: translateY(-2px); /* Ligeramente elevado */
+}
+
+
+/* ================================
+   SECCIÓN SOBRE MÍ
+   ================================ */
+section {
+  padding: 50px 10%;
+}
+
+#sobre\ mi h1 {
+  font-size: 2.2rem;
+  /* Texto con degradado de color aplicado */
+  background: linear-gradient(to right, #a36aff, #4dd0e1);
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+}
+
+#sobre\ mi h2 {
+  margin-top: 10px;
+  font-weight: normal;
+  color: #b0c4de; /* Azul grisáceo suave */
+}
+
+#sobre\ mi p {
+  margin-top: 15px;
+  max-width: 600px; /* Ancho máximo para no ser muy largo */
+  text-align: justify;
+}
+
+#sobre\ mi p {
+  margin-top: 15px;
+  max-width: 700px;
+  text-align: justify;
+  background: rgba(10, 25, 50, 0.8); /* Fondo azul oscuro semitransparente */
+  padding: 20px;
+  border-radius: 12px; /* Bordes suaves */
+  box-shadow: 0 0 15px rgba(163, 106, 255, 0.2); /* Sombra ligera */
+  color: #e6e6e6; /* Texto claro para contraste */
+  line-height: 1.7; /* Más aire entre líneas */
+}
+
+
+/* ================================
+   CARTAS DE PROYECTOS
+   ================================ */
+.conteiner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px; /* Espacio entre cartas */
+  margin-top: 30px;
+}
+
+.carta {
+  background: linear-gradient(160deg, #0f2747, #142d5c); /* Azul degradado */
+  padding: 20px;
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0 0 15px rgba(163, 106, 255, 0.2); /* Sombra suave morada */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carta:hover {
+  transform: translateY(-5px); /* Se eleva un poco */
+  box-shadow: 0 0 25px rgba(163, 106, 255, 0.5); /* Brilla más */
+}
+
+.carta h3 {
+  margin-bottom: 10px;
+  color: #9f5fff; /* Morado */
+}
+
+/* ================================
+   LISTA DE HABILIDADES
+   ================================ */
+#habilidades ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap; /* Se acomoda en varias filas si es necesario */
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#habilidades li {
+  background: rgba(30, 60, 120, 0.7); /* Azul translúcido */
+  padding: 10px 20px;
+  border-radius: 20px; /* Forma de pastilla */
+  box-shadow: 0 0 10px rgba(163, 106, 255, 0.3); /* Efecto glow */
+  transition: background 0.3s ease;
+}
+
+#habilidades li:hover {
+  background: rgba(90, 40, 160, 0.8); /* Se oscurece al pasar el mouse */
+}
+
+/* ================================
+   SECCIÓN DE CONTACTO
+   ================================ */
+#contact {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0d1e33, #14284f); /* Fondo degradado */
+  border-top: 2px solid #3a3a7a;
+}
+
+#contact h1 {
+  color: #a36aff; /* Título en morado */
+}
+
+#contact button {
+  margin-top: 20px;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  background: linear-gradient(90deg, #9f5fff, #4dd0e1); /* Botón degradado */
+  border: none;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+#contact button:hover {
+  box-shadow: 0 0 20px rgba(163, 106, 255, 0.6); /* Glow al pasar el mouse */
+}
